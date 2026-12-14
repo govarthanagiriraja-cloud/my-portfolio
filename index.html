@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Govarthana Giri Raja S — BCA Student Portfolio showcasing skills, projects, and education." />
+  <title>Govarthana Giri Raja S — Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pure-CSS Dark/Light Theme Switch -->
+  <input type="checkbox" id="theme-switch" class="sr-only" aria-label="Toggle dark mode" />
+
+  <div class="page-shell">
+    <main class="portfolio-frame" aria-label="Student Portfolio">
+      <!-- 1. Name Header Bar -->
+      <header class="name-bar">
+        <div class="name-bar__identity">
+          <h1 class="name-bar__title">Govarthana Giri Raja S</h1>
+          <p class="name-bar__subtitle">Bachelor of Computer Applications (BCA) Student</p>
+        </div>
+        <div class="name-bar__actions">
+          <div class="social-links" aria-label="Social links">
+            <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="social-link" href="https://www.linkedin.com/feed/"" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+          <label for="theme-switch" class="theme-toggle" title="Toggle theme">
+            <span class="theme-toggle__icon" aria-hidden="true">&#9680;</span>
+            <span class="theme-toggle__label-dark">Dark</span>
+            <span class="theme-toggle__label-light">Light</span>
+          </label>
+        </div>
+      </header>
+
+      <!-- 2. Hero Split: Description + Photo -->
+      <section class="hero-grid" aria-label="Introduction">
+        <article class="box description-box">
+          <div class="box__header">
+            <span class="box__eyebrow">About</span>
+            <span class="status-badge">Available for opportunities</span>
+          </div>
+          <h2 class="description-box__headline">
+            Building fast, thoughtful web experiences.
+          </h2>
+          <p class="description-box__text">
+            I&apos;m a Bachelor of Computer Applications (BCA) student at Prince Shri Venkateshwara Arts and Science College, Chennai, focused on building practical, user-friendly software and web applications.
+          </p>
+          <ul class="highlight-list" aria-label="Key highlights">
+            <li>Pursuing BCA (Expected Graduation: 2027) with a 7.0 CGPA</li>
+            <li>Built the Smart Parking Slot Prediction System for efficient parking management</li>
+            <li>Strong interest in semantic HTML, modern CSS, Python, and web development</li>
+          </ul>
+          <div class="description-box__cta">
+            <a class="btn btn--primary" href="mailto:giri@example.edu">Contact Me</a>
+            <a class="btn btn--ghost" href="https://github.com/" target="_blank" rel="noopener noreferrer">View GitHub</a>
+          </div>
+        </article>
+
+        <aside class="box photo-box" aria-label="Profile Photo">
+          <div class="photo-frame">
+            <img
+              class="photo-frame__img"
+              src="./profile-photo.jpg"
+              alt="Govarthana Giri Raja S portrait"
+            />
+          </div>
+          <div class="photo-meta">
+            <span class="photo-meta__item">Chennai &bull; BCA Class of 2027</span>
+          </div>
+        </aside>
+      </section>
+
+      <!-- 3. Pure-CSS Segmented Tabs State Inputs -->
+      <input type="radio" name="portfolio-tab" id="tab-input-skills" class="sr-only tab-radio" checked />
+      <input type="radio" name="portfolio-tab" id="tab-input-project" class="sr-only tab-radio" />
+      <input type="radio" name="portfolio-tab" id="tab-input-education" class="sr-only tab-radio" />
+
+      <nav class="tab-bar" aria-label="Portfolio sections">
+        <label for="tab-input-skills" class="tab-btn tab-btn--skills">Skills</label>
+        <label for="tab-input-project" class="tab-btn tab-btn--project">Project</label>
+        <label for="tab-input-education" class="tab-btn tab-btn--education">Education</label>
+      </nav>
+
+      <!-- 4. Tab Panels -->
+      <div class="box content-box">
+        <!-- Skills Panel -->
+        <section id="panel-skills" class="tab-panel content-panel-inner" aria-label="Technical Skills">
+          <div class="section-header">
+            <h2 class="section-header__title">Technical Skills</h2>
+            <span class="section-header__count">10 skills</span>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-group">
+              <h3 class="skill-group__title">Frontend</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>HTML5 &amp; Semantic Markup</span>
+                    <span class="skill-item__level">95%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="HTML5 &amp; Semantic Markup proficiency 95%">
+                    <div class="skill-bar__fill" style="width: 95%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>CSS3 / Flexbox / Grid</span>
+                    <span class="skill-item__level">92%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="CSS3 / Flexbox / Grid proficiency 92%">
+                    <div class="skill-bar__fill" style="width: 92%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>JavaScript (ES6+)</span>
+                    <span class="skill-item__level">88%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="JavaScript proficiency 88%">
+                    <div class="skill-bar__fill" style="width: 88%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>React / TypeScript</span>
+                    <span class="skill-item__level">84%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="React / TypeScript proficiency 84%">
+                    <div class="skill-bar__fill" style="width: 84%;"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-group">
+              <h3 class="skill-group__title">Backend &amp; Data</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>Python &amp; FastAPI</span>
+                    <span class="skill-item__level">86%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="Python &amp; FastAPI proficiency 86%">
+                    <div class="skill-bar__fill" style="width: 86%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>Node.js &amp; Express</span>
+                    <span class="skill-item__level">82%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="Node.js &amp; Express proficiency 82%">
+                    <div class="skill-bar__fill" style="width: 82%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>PostgreSQL / MongoDB</span>
+                    <span class="skill-item__level">78%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="PostgreSQL / MongoDB proficiency 78%">
+                    <div class="skill-bar__fill" style="width: 78%;"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-group">
+              <h3 class="skill-group__title">Tools &amp; Workflow</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>Git &amp; GitHub</span>
+                    <span class="skill-item__level">90%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="Git &amp; GitHub proficiency 90%">
+                    <div class="skill-bar__fill" style="width: 90%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>Figma &amp; UI Prototyping</span>
+                    <span class="skill-item__level">82%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="Figma &amp; UI Prototyping proficiency 82%">
+                    <div class="skill-bar__fill" style="width: 82%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item__row">
+                    <span>Docker &amp; CI/CD</span>
+                    <span class="skill-item__level">75%</span>
+                  </div>
+                  <div class="skill-bar" aria-label="Docker &amp; CI/CD proficiency 75%">
+                    <div class="skill-bar__fill" style="width: 75%;"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Project Panel -->
+        <section id="panel-project" class="tab-panel content-panel-inner" aria-label="Featured Projects">
+          <div class="section-header">
+            <h2 class="section-header__title">Featured Projects</h2>
+            <span class="section-header__count">1 project</span>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-card__top">
+                <h3 class="project-card__title">Smart Parking Slot Prediction System</h3>
+                <span class="project-card__year">2026</span>
+              </div>
+              <p class="project-card__desc">
+                <strong>Objective:</strong> The main objective is to support efficient parking management by providing information about parking-slot availability and helping reduce the time spent searching for a space.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Prediction System</span>
+                <span class="tag">Parking Management</span>
+                <span class="tag">Web Interface</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Education Panel -->
+        <section id="panel-education" class="tab-panel content-panel-inner" aria-label="Education & Credentials">
+          <div class="section-header">
+            <h2 class="section-header__title">Education &amp; Credentials</h2>
+            <span class="section-header__count">3 entries</span>
+          </div>
+
+          <div class="education-timeline">
+            <article class="edu-card">
+              <div class="edu-card__header">
+                <h3 class="edu-card__degree">Bachelor of Computer Applications (BCA)</h3>
+                <span class="edu-card__period">Expected Graduation: 2027</span>
+              </div>
+              <p class="edu-card__school">Prince Shri Venkateshwara Arts and Science College, Gowrivakkam, Chennai</p>
+              <p class="edu-card__details">
+                CGPA: 7.0
+              </p>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-card__header">
+                <h3 class="edu-card__degree">Higher Secondary (12th)</h3>
+                <span class="edu-card__period">2023&ndash;2024</span>
+              </div>
+              <p class="edu-card__school">National Higher Secondary School</p>
+              <p class="edu-card__details">
+                Percentage: 67%
+              </p>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-card__header">
+                <h3 class="edu-card__degree">SSLC (10th)</h3>
+                <span class="edu-card__period">2021&ndash;2022</span>
+              </div>
+              <p class="edu-card__school">National Higher Secondary School</p>
+              <p class="edu-card__details">
+                Percentage: 61%
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
